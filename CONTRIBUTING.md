@@ -5,9 +5,14 @@ request can be merged, and how to add a new method or dataset.
 
 ## Before your first pull request
 
-1. **Sign the Contributor License Agreement (CLA).** The CLA Assistant bot will comment on your
-   first PR with a link. This is a one-time step — make sure the name/email you sign with matches
-   your GitHub account, since mismatches are the most common reason this gets stuck.
+1. **Sign the Contributor License Agreement (CLA).** Read [`CLA.md`](./CLA.md), then post the
+   following comment on your pull request (exact phrase, as-is):
+
+   > I have read the CLA Document and I hereby sign the CLA
+
+   The CLA Assistant bot will record your signature in `signatures/cla.json` and mark the check
+   green. This is a one-time step per GitHub account — subsequent PRs are recognised
+   automatically.
 2. **Read the license-header rule below** and apply it to any new source file.
 
 ## Every contribution should
